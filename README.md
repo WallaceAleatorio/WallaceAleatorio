@@ -16,9 +16,6 @@
 <a href="https://github.com/WallaceAleatorio">
 <img src="https://img.shields.io/badge/GitHub-WallaceAleatorio-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
-<img src="https://komarev.com/ghpvc/?username=WallaceAleatorio&color=8B5CF6&style=for-the-badge&label=PROFILE+VIEWS"/>
-
 </div>
 
 ---
