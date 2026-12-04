@@ -1,115 +1,146 @@
 
-<!-- ===================================================== -->
-<!--                  WALLACE ALEATORIO                    -->
-<!-- ===================================================== -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B33,100:2962FF&height=200&section=header&text=Wallace%20Aleatorio&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Technology%20%7C%20Development%20%7C%20Data&descAlignY=60&descSize=16"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090611,50:251044,100:8B5CF6&height=210&section=header&text=Wallace%20Aleatorio&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=DEVELOPMENT%20%7C%20DATA%20%7C%20TECHNOLOGY&descAlignY=60&descSize=14"/>
 
 <a href="https://github.com/WallaceAleatorio">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=T%C3%A9cnico+em+Inform%C3%A1tica;Estudante+de+Desenvolvimento;An%C3%A1lise+de+Dados+%7C+Desenvolvimento;Intelig%C3%AAncia+Artificial+%7C+Redes" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=650&lines=T%C3%A9cnico+em+Inform%C3%A1tica;Estudante+de+Desenvolvimento;Java+%7C+Python+%7C+SQL;Explorando+Dados%2C+IA+e+Tecnologia" />
 </a>
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-WallaceAleatorio-181717?style=for-the-badge&logo=github)](https://github.com/WallaceAleatorio)
-![Profile Views](https://komarev.com/ghpvc/?username=WallaceAleatorio&color=2962FF&style=for-the-badge&label=PROFILE+VIEWS)
+<img src="./assets/transferir.gif" width="155" alt="Animação do Snoopy"/>
+
+<br/><br/>
+
+<a href="https://github.com/WallaceAleatorio">
+<img src="https://img.shields.io/badge/GitHub-WallaceAleatorio-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=WallaceAleatorio&color=8B5CF6&style=for-the-badge&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre mim
-
-Olá! Sou **Wallace**, Técnico em Informática e estudante na área de Desenvolvimento de Software.
-
-Tenho interesse em diferentes áreas da tecnologia e busco desenvolver uma visão ampla sobre como sistemas, dados e infraestrutura se conectam.
-
-Minha trajetória de aprendizado envolve principalmente:
-
-- 📊 **Análise de Dados:** exploração, organização e interpretação de dados.
-- 💻 **Desenvolvimento de Software:** construção de aplicações e soluções utilizando Java e Python.
-- 🌐 **Desenvolvimento Web:** conhecimentos em desenvolvimento de aplicações e APIs.
-- 🤖 **Inteligência Artificial:** interesse em IA, automação e aplicações inteligentes.
-- 🖧 **Redes de Computadores:** infraestrutura, conectividade e fundamentos de redes.
-- 🗄️ **Banco de Dados:** consultas SQL, modelagem e utilização de diferentes SGBDs.
-
-Estou sempre buscando aprender novas tecnologias, aprimorar minhas habilidades e transformar conhecimentos em projetos práticos.
-
----
-
-## 🛠️ Tecnologias e ferramentas
-
-### Linguagens de programação
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=java,python" />
-</div>
-
-### Frameworks e desenvolvimento
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=spring,fastapi,html,css,js" />
-</div>
-
-### Banco de dados
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb" />
-</div>
-
-### Ferramentas e ambiente
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker" />
-</div>
-
----
-
-## 📊 Estatísticas do GitHub
+<h2 align="center">⌁ SOBRE MIM</h2>
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=WallaceAleatorio&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" />
+**Olá! Sou Wallace.**
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WallaceAleatorio&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+Técnico em Informática e estudante de Desenvolvimento de Software, desenvolvedor de soluções que conectem programação, dados e inovação.
+
+</div>
+
+Tenho conhecimentos e interesses em diferentes segmentos da área de tecnologia, com foco principalmente em:
+
+- Análise e exploração de dados.
+- Desenvolvimento de software com Java e Python.
+- Desenvolvimento de APIs e aplicações web.
+- Inteligência Artificial e automação.
+- Redes de computadores e infraestrutura.
+- Banco de dados, consultas SQL e diferentes SGBDs.
+
+Meu objetivo é continuar evoluindo tecnicamente, desenvolver projetos práticos e ampliar minha experiência na construção de soluções tecnológicas.
+
+---
+
+<h2 align="center">⌁ TECNOLOGIAS & FERRAMENTAS</h2>
+
+<h3 align="center">Linguagens de programação</h3>
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=java,python&theme=dark"/>
+</div>
+
+<h3 align="center">Frameworks</h3>
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=spring,fastapi&theme=dark"/>
+</div>
+
+<h3 align="center">Banco de dados</h3>
+
+<div align="center">
+<img src="https://img.shields.io/badge/SQL-8B5CF6?style=for-the-badge&logo=databricks&logoColor=white"/>
+<img src="https://img.shields.io/badge/Relational%20Databases-6D28D9?style=for-the-badge&logo=postgresql&logoColor=white"/>
+</div>
+
+<h3 align="center">Ferramentas e ambiente</h3>
+
+<div align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark"/>
+</div>
+
+---
+
+<h2 align="center">⌁ ESTATÍSTICAS DO GITHUB</h2>
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=WallaceAleatorio&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=A78BFA&text_color=E9D5FF&include_all_commits=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WallaceAleatorio&layout=compact&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=E9D5FF&langs_count=8"/>
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=WallaceAleatorio&theme=tokyonight&hide_border=true" />
+<img width="65%" src="https://streak-stats.demolab.com?user=WallaceAleatorio&hide_border=true&background=0D1117&ring=A78BFA&fire=C084FC&currStreakLabel=C084FC&sideLabels=C084FC&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA"/>
 
 </div>
 
 ---
 
-## 🐍 Contribuições
+<h2 align="center">⌁ CONTRIBUIÇÕES</h2>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/WallaceAleatorio/WallaceAleatorio/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+<img src="https://raw.githubusercontent.com/WallaceAleatorio/WallaceAleatorio/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" width="100%"/>
 
 </div>
 
 ---
 
-## 🎯 Objetivos
+<h2 align="center">⌁ OBJETIVOS</h2>
 
-- Desenvolver projetos cada vez mais completos.
-- Aprofundar conhecimentos em Java, Python e desenvolvimento de APIs.
-- Evoluir em análise e engenharia de dados.
-- Explorar aplicações de Inteligência Artificial.
-- Aprimorar conhecimentos em infraestrutura e redes.
-- Construir soluções que unam diferentes áreas da tecnologia.
+<div align="center">
+
+| Área | Objetivo |
+|:---:|:---|
+| Desenvolvimento | Evoluir em Java, Python e APIs |
+| Dados | Aprofundar conhecimentos em análise de dados |
+| Inteligência Artificial | Explorar aplicações e automações com IA |
+| Banco de Dados | Aprimorar SQL e modelagem de dados |
+| Infraestrutura | Expandir conhecimentos em redes |
+
+</div>
+
+---
+
+<h2 align="center">⌁ PROJETOS</h2>
+
+<div align="center">
+
+**Transformando conhecimento em projetos práticos.**
+
+Acompanhe meus repositórios para conhecer minhas aplicações, estudos e experimentos.
+
+<a href="https://github.com/WallaceAleatorio?tab=repositories">
+<img src="https://img.shields.io/badge/VER%20MEUS%20REPOSITÓRIOS-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
 <div align="center">
 
-### "A tecnologia conecta ideias, dados e possibilidades."
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:251044,100:090611&height=120&section=footer"/>
+
+<sub>Construindo conhecimento, uma linha de código por vez.</sub>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2962FF,50:161B33,100:0D1117&height=120&section=footer"/>
+<sub>© Wallace Aleatorio</sub>
 
 </div>
